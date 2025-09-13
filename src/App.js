@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Navbar from "./components/Navbar";
+import ProductList from "./components/ProductList";
+import Footer from "./components/Footer";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div>
+      <Navbar />
+      <header className="bg-red-600 text-white p-12 text-center">
+        <h1 className="text-4xl font-bold">Welcome to Our Meat Store</h1>
+        <p className="mt-4 text-lg">Fresh and high-quality meats delivered to your door</p>
       </header>
+      <ProductList />
+      <Footer />
     </div>
   );
-}
+};
 
 export default App;
